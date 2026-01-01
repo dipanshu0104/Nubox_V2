@@ -17,6 +17,11 @@ export default defineConfig(({ mode }) => {
           changeOrigin: true,
           secure: false,
         },
+        [env.VITE_USER_API_BASE]: {
+          target: "http://localhost:5000",
+          changeOrigin: true,
+          secure: false,
+        },
 
         [env.VITE_SOCKET_PATH]: {
           target: "http://localhost:5000",
@@ -25,7 +30,7 @@ export default defineConfig(({ mode }) => {
           secure: false,
         },
 
-        "/files": {
+        [env.VITE_FILE_API_BASE]: {
           target: "http://localhost:5000",
           changeOrigin: true,
           secure: false,

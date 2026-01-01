@@ -60,7 +60,7 @@ const BatchActionsDropdown = ({
                 exit={{ opacity: 0, y: -6 }}
                 transition={{ duration: 0.15 }}
                 className="absolute right-0 mt-2 w-44 rounded-lg bg-gray-900
-                           border border-gray-800 shadow-lg z-40"
+                           border border-gray-800 shadow-lg z-40 overflow-hidden"
               >
                 <button
                   onClick={() => {

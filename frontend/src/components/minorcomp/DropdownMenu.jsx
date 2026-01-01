@@ -92,7 +92,7 @@ const DropdownMenu = ({ index, file, toggleDropdown, dropdownOpen }) => {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
-            className="absolute z-20 right-2 top-8 w-40 bg-gray-800 rounded-lg shadow-lg p-2"
+            className="absolute z-20 right-2 top-8 w-40 bg-gray-800 rounded-lg shadow-lg p-2 border border-gray-700"
           >
             <DesktopAction
               icon={<AiOutlineEye />}
